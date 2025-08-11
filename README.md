@@ -60,7 +60,7 @@
     <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_(2020).svg" width="42px" alt="Gmail" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/swaroopa-goswami" target="_blank">
+  <a href="https://www.linkedin.com/in/swaroopa-goswami-833011293" target="_blank">
     <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" width="42px" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
